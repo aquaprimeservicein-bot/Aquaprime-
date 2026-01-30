@@ -1,0 +1,8 @@
+{
+  "name": "Aquaprime+",
+  "description": "A simplified water purifier subscription management application with minimal UI design, focused on subscription validity and service requests.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
